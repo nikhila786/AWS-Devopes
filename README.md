@@ -1,3 +1,19 @@
+# AWS VPC Design and Automation Using Terraform
+
+Project Prepared By:nikhila kalla
+Course: AWS Cloud Computing
+Project Domain: Cloud Computing and Networking
+Technologies Used: AWS, Terraform
+
+# Project Overview
+
+This project demonstrates AWS Virtual Private Cloud (VPC) design and infrastructure automation using Terraform.
+
+Original project source: https://github.com/techiescamp/devops-projects
+
+This repository is an adapted copy for learning and academic purposes.
+
+
 # Real-World DevOps Projects For Learning
 
 DevOps Real World Projects for Aspiring DevOps Engineers [Beginner to Advanced]
